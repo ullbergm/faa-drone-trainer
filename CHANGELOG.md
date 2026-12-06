@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.5.0](https://github.com/ullbergm/faa-drone-trainer/compare/v2.4.0...v2.5.0) (2026-12-06)
+
+
+### Features
+
+* **engine:** run a mock exam against the real exam's time limit ([d8d6ac2](https://github.com/ullbergm/faa-drone-trainer/commit/d8d6ac27e91855b893b28f9b88dddca6ff0bf123))
+* **engine:** warn when a numeric answer stands out from its distractors ([d8d6ac2](https://github.com/ullbergm/faa-drone-trainer/commit/d8d6ac27e91855b893b28f9b88dddca6ff0bf123))
+
+
+### Bug Fixes
+
+* **engine:** stop auto-merge lapsing on Dependabot bumps that edit a workflow ([d8d6ac2](https://github.com/ullbergm/faa-drone-trainer/commit/d8d6ac27e91855b893b28f9b88dddca6ff0bf123))
+* sync trainer-engine v2.4.0 ([d8d6ac2](https://github.com/ullbergm/faa-drone-trainer/commit/d8d6ac27e91855b893b28f9b88dddca6ff0bf123))
+
 ## [2.4.0](https://github.com/ullbergm/faa-drone-trainer/compare/v2.3.1...v2.4.0) (2026-12-06)
 
 
