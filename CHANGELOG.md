@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.6.0](https://github.com/ullbergm/faa-drone-trainer/compare/v2.5.1...v2.6.0) (2026-12-06)
+
+
+### Features
+
+* **engine:** bottom tab bar on phones and wider panel layouts on desktop ([0c3106c](https://github.com/ullbergm/faa-drone-trainer/commit/0c3106cd3b4b1e7f0b465dedb6f931b5fb91432c))
+
+
+### Bug Fixes
+
+* sync trainer-engine v2.5.0 ([0c3106c](https://github.com/ullbergm/faa-drone-trainer/commit/0c3106cd3b4b1e7f0b465dedb6f931b5fb91432c))
+
 ## [2.5.1](https://github.com/ullbergm/faa-drone-trainer/compare/v2.5.0...v2.5.1) (2026-12-06)
 
 
