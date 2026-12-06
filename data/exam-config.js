@@ -44,8 +44,11 @@ const EXAM_CONFIG = {
   // asks 60 questions in 120 minutes; the recurrent training course ends in
   // a 45-question knowledge check over a narrower set of topics (weather,
   // loading, performance, radio, and physiology are initial-only).
+  // `minutes` puts the initial test's mock exam on that 120-minute clock. The
+  // recurrent check is the end of an online course, not a proctored sitting,
+  // and the FAA publishes no limit for it, so it stays untimed.
   exams: [
-    { key: 'initial', name: 'Part 107 Initial Knowledge Test', sections: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14], count: 60 },
+    { key: 'initial', name: 'Part 107 Initial Knowledge Test', sections: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14], count: 60, minutes: 120 },
     { key: 'recurrent', name: 'Part 107 Recurrent Knowledge Check', sections: [1, 2, 6, 11, 12, 13, 14], count: 45 },
     // Part 108 (beyond visual line of sight) is still a proposed rule with no
     // test to study for. When the FAA finalizes it and publishes testable
