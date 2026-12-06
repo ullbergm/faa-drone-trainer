@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.6.1](https://github.com/ullbergm/faa-drone-trainer/compare/v2.6.0...v2.6.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **engine:** open the About page when the app loads straight at it ([9b2febd](https://github.com/ullbergm/faa-drone-trainer/commit/9b2febdfffdfebda67759ffc498b924155e63754))
+* sync trainer-engine v2.5.1 ([9b2febd](https://github.com/ullbergm/faa-drone-trainer/commit/9b2febdfffdfebda67759ffc498b924155e63754))
+
 ## [2.6.0](https://github.com/ullbergm/faa-drone-trainer/compare/v2.5.1...v2.6.0) (2026-12-06)
 
 
