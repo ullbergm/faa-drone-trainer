@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.1](https://github.com/ullbergm/faa-drone-trainer/compare/v2.5.0...v2.5.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* redeploy the site after the 2.4.0 and 2.5.0 deploys failed ([cfa5be2](https://github.com/ullbergm/faa-drone-trainer/commit/cfa5be202790a7efa508d4ab31aed49b472839e0))
+
 ## [2.5.0](https://github.com/ullbergm/faa-drone-trainer/compare/v2.4.0...v2.5.0) (2026-12-06)
 
 
