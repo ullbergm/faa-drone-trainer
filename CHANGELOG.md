@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.0](https://github.com/ullbergm/faa-drone-trainer/compare/v2.3.1...v2.4.0) (2026-12-06)
+
+
+### Features
+
+* give the initial knowledge test its 120-minute limit ([46ada96](https://github.com/ullbergm/faa-drone-trainer/commit/46ada96d4acbb80d0198adcdd25802faeb6a20a0))
+
 ## [2.3.1](https://github.com/ullbergm/faa-drone-trainer/compare/v2.3.0...v2.3.1) (2026-09-27)
 
 
